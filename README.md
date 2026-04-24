@@ -32,3 +32,7 @@ uv run uvicorn main:app
 
 Start Ingest:
 npx inngest-cli@latest dev -u http://127.0.0.1:8000/api/inngest
+
+
+Start uvicorn:
+uv run streamlit run .\streamlit_app.py
